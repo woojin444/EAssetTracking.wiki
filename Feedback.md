@@ -1,0 +1,2 @@
+The team received feedback from our clients, tutor, course convenor and observers through various methods. The team analysed said feedback and reflected for improvements on the project and are shown in the [Google Drive](https://docs.google.com/document/d/1rkZmpdmAExL7jKnE6tXqHUPsCB86eKCPO98Ksk-Wqr4).
+As for feedback from the end users, please make note of the great difficulty in communicating with the end users since Thales has not specified.
