@@ -1,5 +1,5 @@
 The original funding on the project was 100 AUD, however the this may vary depending on the scope of the projecct and may increase with proper cost analysis.
-The main resources required for the project include the following:
+The main resources required for the project include the following: <br />
 | Item | Amount | Price (each) | Price (total) | Supplier | URL | 
 |:----:|:------:|:------------:|:-------------:|:--------:|:---:|
 | Arduino Uno | 2 | $16.45 | $32.90 | Aus Electronics Direct | [url](https://www.auselectronicsdirect.com.au/arduino-uno-development-board-with-usb-cable?gclid=CjwKCAjwhcjVBRBHEiwAoDe5x4QL-5WigOd4S8mDddVHCD3hPfnuuip0l1O2nTBYodGwS7CAsFO5SRoCBNwQAvD_BwE) |
