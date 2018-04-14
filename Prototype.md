@@ -6,9 +6,7 @@ Testing of received signal strength in different environments to simulate an oil
 ![Iteration1](https://github.com/woojin444/EAssetTracking/blob/master/Landing/Iteration1.png)<br />
 In this iteration, the two Arduinos and the wireless transmitters and recievers will be used. The system can also use path loss model to determine the distance from the transmitter to the reciever.<br />
 
-#### 06/04/2018 ~ 08/04/2018
-
-Various tests were conducted on the components and the breadboard: Initial communication between Arduinos, error testing, 7-seg display and accelerometer tests.
+#### [06/04/2018 ~ 08/04/2018](https://github.com/woojin444/EAssetTracking/wiki/_06-04-2018)
 
 #### 09/04/2018
 
