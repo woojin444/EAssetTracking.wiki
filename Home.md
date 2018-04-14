@@ -1,1 +1,18 @@
 Asset Tracking Wiki Home Page
+
+* [Google Drive](https://drive.google.com/drive/folders/1BfC2GblDcJzaHpplwMftEAtmfsnnyhIr) 
+* [Project Brief](https://github.com/woojin444/EAssetTracking/blob/master/GoogleDrive/Thales%20Material/Thales-Techlauncher-2018-S1.pdf)
+* [Client's Vision](#clients-vision)
+* [Project Purpose](#project-purpose)
+* [Project Scope](#project-scope)
+* [Requirements](#requirements)
+* [Stakeholders](#stakeholders)
+* [Resources and Costs](#resources-and-costs)
+* [System Architecture](#system-architecture)
+* [Prototype](#prototype)
+* [Risks and Constraints](#risks-and-constraints)
+* [Feedback](#feedback)
+* [Meetings](#meetings-schedule)
+* [Timeline](#timeline)
+* [Contributors](#contributors)
+* [Tools](#tools)
